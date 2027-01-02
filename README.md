@@ -249,5 +249,5 @@ MyChat (نجوى) is a full-stack, real-time messaging application designed from
 **Abdelrhman Mohamed** — Full-Stack Developer
 
 * Portfolio: [abdelrhman.online](https://abdelrhman.online)
-* GitHub: [github.com/abdelrahmanmohamed-web](https://github.com/abdelrahmanmohamed-web)
+* GitHub: [github.com/ar-khabiri](https://github.com/ar-khabiri)
 * LinkedIn: [linkedin.com/in/abdelrhman-mohammad-683632337](https://www.linkedin.com/in/abdelrhman-mohammad-683632337)
